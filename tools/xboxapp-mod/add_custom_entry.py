@@ -39,7 +39,7 @@ PREVIOUS_ENTRY = {
     "id": "166b5d59-cf07-49e6-9609-a23037d81322",
     "lastPlayedDate": "1791540352118",
     "addedDate": "1791540306169",
-    "imagePath": r"%LOCALAPPDATA%\Packages\Microsoft.GamingApp_8wekyb3d8bbwe\LocalState\CustomLibraryManagement\Images\3220284469658167772.png",
+    "imagePath": os.environ["LOCALAPPDATA"] + r"\Packages\Microsoft.GamingApp_8wekyb3d8bbwe\LocalState\CustomLibraryManagement\Images\3220284469658167772.png",
     "title": "SP Football Life 2026",
     "installLocation": r"D:\Games\SP Football Life 2026" + "\\",
     "executableName": "FL 2026 start.exe",
